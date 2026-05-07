@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+.idea/
+.vscode/
+
+# scratch repos created while testing
+/_scratch_*/
